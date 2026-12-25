@@ -1,0 +1,26 @@
+[package]
+name = "trivia-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "quizbreaker"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+async-channel.workspace = true
+global-hotkey.workspace = true
+gpui-kit.workspace = true
+image.workspace = true
+objc2.workspace = true
+objc2-app-kit.workspace = true
+objc2-foundation.workspace = true
+smallvec = "1"
+tokio.workspace = true
+trivia-ai.workspace = true
+trivia-auth.workspace = true
+trivia-capture.workspace = true
+trivia-core.workspace = true
+trivia-ocr.workspace = true

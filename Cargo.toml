@@ -1,0 +1,60 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/ocr",
+    "crates/capture",
+    "crates/auth",
+    "crates/ai",
+    "crates/app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+trivia-core = { path = "crates/core" }
+trivia-ocr = { path = "crates/ocr" }
+trivia-capture = { path = "crates/capture" }
+trivia-auth = { path = "crates/auth" }
+trivia-ai = { path = "crates/ai" }
+
+anyhow = "1"
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "net", "io-util"] }
+reqwest = { version = "0.13", default-features = false, features = ["http2", "json", "stream", "native-tls", "charset", "system-proxy", "socks"] }
+futures-util = "0.3"
+async-channel = "2"
+cc = "1"
+objc2 = "0.6"
+objc2-foundation = { version = "0.3", features = ["std", "NSArray", "NSData", "NSDictionary", "NSError", "NSString"] }
+objc2-vision = { version = "0.3", default-features = false, features = ["std", "VNRequest", "VNRequestHandler", "VNRecognizeTextRequest", "VNObservation", "VNTypes", "objc2-core-foundation"] }
+objc2-app-kit = "0.3"
+xcap = "0.10"
+global-hotkey = "0.11"
+gpui-kit = { version = "1.1", default-features = false, features = ["gpui-pre", "component", "assets"] }
+
+[profile.dev.package.image]
+opt-level = 3
+
+[profile.dev.package.png]
+opt-level = 3
+
+[profile.dev.package.zune-jpeg]
+opt-level = 3
+
+[profile.dev.package.trivia-capture]
+opt-level = 3
+
+[profile.dev.package.xcap]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+strip = true
+codegen-units = 1
