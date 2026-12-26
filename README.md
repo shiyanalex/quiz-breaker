@@ -2,6 +2,8 @@
 
 Trivia solver built with Rust, GPUI, and native Apple Vision OCR. Inspired by [robbinghood_live](https://github.com/vikvang/robbinghood_live/).
 
+![QuizBreaker Demo](assets/demo.gif)
+
 ## Features
 
 - **Native macOS capture (60 FPS):** Screen region via `ScreenCaptureKit` or webcam via `AVFoundation`, with instant frame reuse on scan.
