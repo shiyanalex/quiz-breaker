@@ -1,6 +1,6 @@
 # QuizBreaker
 
-Fast macOS trivia assistant built with Rust, GPUI, and native Apple Vision OCR. Inspired by [robbinghood_live](https://github.com/vikvang/robbinghood_live/).
+Trivia solver built with Rust, GPUI, and native Apple Vision OCR. Inspired by [robbinghood_live](https://github.com/vikvang/robbinghood_live/).
 
 ## Features
 
