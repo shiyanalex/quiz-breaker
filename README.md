@@ -1,6 +1,7 @@
 # QuizBreaker
 
-Trivia solver built with Rust, GPUI, and native Apple Vision OCR. Inspired by [robbinghood_live](https://github.com/vikvang/robbinghood_live/).
+Quiz/Trivia solver built with Rust, GPUI, and native Apple Vision OCR.\
+Inspired by [robbinghood_live](https://github.com/vikvang/robbinghood_live/).
 
 ![QuizBreaker Demo](assets/demo.gif)
 
