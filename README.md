@@ -1,6 +1,6 @@
 # QuizBreaker
 
-Real-time AI quiz solver for your screen or camera on macOS. Built with Rust, [GPUI](https://www.gpui.rs/), and native Apple Vision OCR.\
+Real-time AI quiz solver via screen capture or webcam. Built with Rust, [GPUI](https://www.gpui.rs/), and native Apple Vision OCR.\
 Inspired by [robbinghood_live](https://github.com/vikvang/robbinghood_live/).
 
 ![QuizBreaker Demo](assets/demo.gif)
